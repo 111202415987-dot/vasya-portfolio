@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  background-color: #120508;
+  background-image:
+    radial-gradient(60rem 40rem at 85% -10%, rgba(142, 27, 47, 0.3), transparent 60%),
+    radial-gradient(50rem 36rem at -10% 40%, rgba(59, 13, 24, 0.72), transparent 60%),
+    radial-gradient(45rem 30rem at 50% 105%, rgba(142, 27, 47, 0.16), transparent 65%);
+  background-attachment: fixed;
+  color: #f5efea;
+}
+
+::selection {
+  background: #8e1b2f;
+  color: #f5efea;
+}
+
+:focus-visible {
+  outline: 2px solid #f5efea;
+  outline-offset: 3px;
+}
+
+@layer components {
+  .panel {
+    @apply relative rounded-[2rem] border border-ink-800/90 bg-ink-900/80 shadow-[0_24px_60px_-28px_rgba(0,0,0,0.65)] backdrop-blur-sm;
+  }
+  .pill {
+    @apply inline-flex items-center rounded-full border border-ink-800 bg-ink-950/75 px-4 py-2 text-sm font-medium text-cream;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-200 active:scale-[0.98];
+  }
+  .editorial-kicker {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-rose/85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

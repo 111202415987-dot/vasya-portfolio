@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B0D18"/><stop offset="1" stop-color="#8E1B2F"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#g)"/>
+<circle cx="640.0" cy="180.0" r="176.0" fill="#F5EFEA" fill-opacity="0.08"/>
+<circle cx="120.0" cy="850.0" r="240.0" fill="#120508" fill-opacity="0.25"/>
+<text x="50%" y="52%" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="304" fill="#F5EFEA" fill-opacity="0.9">03</text>
+<text x="50%" y="900.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#F5EFEA" fill-opacity="0.75">Seminar Nasional TI 2025</text>
+</svg>

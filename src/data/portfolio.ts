@@ -17,7 +17,7 @@ export const portfolio: Portfolio = {
     semester: 5,
     entryYear: 2024,
     gpa: "3,82",
-    organization: "Departemen Media Informasi HMTI",
+    organization: "Himpunan Mahasiswa Teknik Informatika",
     avatar: "/images/avatar.svg",
     headline: ["Kreatif di layar,", "logis di balik kode."],
     about: [
